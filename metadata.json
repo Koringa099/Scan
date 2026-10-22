@@ -1,0 +1,6 @@
+{
+  "name": "Scan - Gabarit.io Exam & Grade Management",
+  "description": "School exam scanner, student assessment results, answer sheets, classes, and subjects management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
